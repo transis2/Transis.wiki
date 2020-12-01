@@ -2,7 +2,7 @@
 
 * Ir em Z:\Programas\Microsoft (SQL Server 2019 ou SQL Server 2019 Express)
 
-* Copiar o executável **SQLServer2019-SSEI-Expr** de 4MB para a maquina do cliente e depois rodar ele para fazer o download
+* Copiar o executável **SQLServer2019-SSEI-Expr** de 4MB para a máquina do cliente e depois rodar ele para fazer o download
 > - selecionar baixar mídia
 > - em inglês
 > - Express Core
